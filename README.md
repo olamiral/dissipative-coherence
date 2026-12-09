@@ -17,7 +17,7 @@ Each published version of the code has a git tag, and each published asset has i
 
 | Tag | What it corresponds to | DOI |
 |---|---|---|
-| (none yet) | | |
+| `v1.0` | First release. `paper-simulation/` is identical, file for file, to the archive at https://doi.org/10.5281/zenodo.23745472 (paper v5.1). `worked-examples/egbert-barandiaran-2011/` is new in this release. | See the Zenodo record of this repository |
 
 ## AI use
 
