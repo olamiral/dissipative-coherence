@@ -27,4 +27,4 @@ The concepts are the author's. The formalisation and the code were developed wit
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, all rights are reserved by the author.
+Creative Commons Attribution 4.0 International (CC BY 4.0), the same licence as the Zenodo archive. See `LICENSE`. You may reuse and adapt the code if you give credit: please cite the paper above.
