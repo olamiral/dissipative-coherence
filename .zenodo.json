@@ -1,0 +1,19 @@
+{
+  "title": "Dissipative Coherence: source code (paper simulation and worked examples)",
+  "upload_type": "software",
+  "description": "<p>Source code for the paper <em>Dissipative Coherence: Regulatory Solvency and a Formal, Substrate-Independent Definition of Health for Active Dissipative Systems</em> (O. L. Lamiral).</p><p><code>paper-simulation/</code> holds the worked example of the paper (Section 8). <code>worked-examples/egbert-barandiaran-2011/</code> applies the framework to the minimal metabolism of Egbert &amp; Barandiaran (2011) with a cost of movement added; it was written after the paper.</p><p>The concepts are the author's. The formalisation and the code were developed with AI tools under his direction, as the paper states in its section on AI use.</p>",
+  "creators": [
+    {
+      "name": "Lamiral, Olivier Laurent",
+      "affiliation": "Independent Researcher, São Paulo, SP, Brazil",
+      "orcid": "0009-0001-5720-1917"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["dissipative systems", "viability", "regulatory solvency", "artificial life", "minimal metabolism"],
+  "related_identifiers": [
+    {"identifier": "10.20944/preprints202611.0640.v2", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.23745472", "relation": "continues", "scheme": "doi"}
+  ]
+}
