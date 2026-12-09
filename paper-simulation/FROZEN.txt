@@ -1,0 +1,5 @@
+v4.1 rule frozen at 2026-10-19T04:29:59Z before HELD2 was run for the first time.
+diagnose() and first_failure() in model.py, the scenarios in scen.py (HELD2 included) and run_eval41.py were not changed after this point.
+490357aee2615f87c40cafcb55367081684f7a986237d9ad3f0f942d01819df9  model.py
+e42538223ab207bdd5de097cf87adf84aabca41102832bcbca3dce4c98e7252d  scen.py
+9ba20411674d63adc3d0ea593629c190469d76701c022746fb43a25ae417a457  run_eval41.py

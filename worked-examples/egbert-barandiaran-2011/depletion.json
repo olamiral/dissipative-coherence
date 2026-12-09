@@ -1,0 +1,177 @@
+{
+ "eps": 0.002,
+ "r": 0.05,
+ "S": 0.15,
+ "T": 300.0,
+ "n": 100,
+ "k": 0.2,
+ "uniform": [
+  {
+   "eps": 0.0,
+   "policy": "stay",
+   "c": 0.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 7.57259929569378,
+   "spent_per_time": 0.0
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 0.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 7.572599295693781,
+   "spent_per_time": 0.0
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 2.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 7.4466374426932544,
+   "spent_per_time": 0.39999999999997754
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 4.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 7.309615662435108,
+   "spent_per_time": 0.7999999999999551
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 6.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 7.15852268317808,
+   "spent_per_time": 1.2000000000000406
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 8.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 6.988714002604679,
+   "spent_per_time": 1.5999999999999102
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 10.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 6.792330794030277,
+   "spent_per_time": 2.0000000000002265
+  },
+  {
+   "eps": 0.0,
+   "policy": "tumble",
+   "c": 12.0,
+   "survival": 1.0,
+   "mean_life": 300.0,
+   "mean_A": 6.553967929896869,
+   "spent_per_time": 2.400000000000081
+  },
+  {
+   "eps": 0.002,
+   "policy": "stay",
+   "c": 0.0,
+   "survival": 0.0,
+   "mean_life": 27.550000000000015,
+   "mean_A": 0.0,
+   "spent_per_time": 0.0
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 0.0,
+   "survival": 0.99,
+   "mean_life": 297.6735,
+   "mean_A": 6.580140363271739,
+   "spent_per_time": 0.0
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 2.0,
+   "survival": 0.75,
+   "mean_life": 268.746,
+   "mean_A": 6.242003255302821,
+   "spent_per_time": 0.400039013110045
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 4.0,
+   "survival": 0.0,
+   "mean_life": 67.757,
+   "mean_A": 0.0,
+   "spent_per_time": 0.8008699133757563
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 6.0,
+   "survival": 0.0,
+   "mean_life": 29.522000000000002,
+   "mean_A": 0.0,
+   "spent_per_time": 1.2029884669407673
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 8.0,
+   "survival": 0.0,
+   "mean_life": 15.287,
+   "mean_A": 0.0,
+   "spent_per_time": 1.6072755294057826
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 10.0,
+   "survival": 0.0,
+   "mean_life": 8.489,
+   "mean_A": 0.0,
+   "spent_per_time": 2.0133249084029994
+  },
+  {
+   "eps": 0.002,
+   "policy": "tumble",
+   "c": 12.0,
+   "survival": 0.0,
+   "mean_life": 5.867000000000001,
+   "mean_A": 0.0,
+   "spent_per_time": 2.4205295604327075
+  }
+ ],
+ "hill": [
+  {
+   "policy": "stay",
+   "survival": 0.0,
+   "mean_life": 25.949999999999985,
+   "mean_A": 0.0,
+   "spent_per_time": 0.0
+  },
+  {
+   "policy": "tumble",
+   "survival": 0.0,
+   "mean_life": 31.965500000000002,
+   "mean_A": 0.0,
+   "spent_per_time": 0.0
+  },
+  {
+   "policy": "pause",
+   "survival": 0.0,
+   "mean_life": 32.231500000000004,
+   "mean_A": 0.0,
+   "spent_per_time": 0.0
+  }
+ ]
+}
